@@ -1,4 +1,4 @@
-const CACHE = "honors-algebra-2-prep-v88";
+const CACHE = "honors-algebra-2-prep-v90";
 const APP_FILES = [
   "./",
   "./index.html",
